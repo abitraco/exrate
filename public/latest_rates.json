@@ -11,62 +11,62 @@
     "cashSell": 189.89,
     "ttSend": 201.87,
     "ttReceive": 197.89,
-    "timestamp": "2026-12-31T21:42:08.340Z"
+    "timestamp": "2027-01-01T02:24:30.077Z"
   },
   {
     "id": "20261231-EUR",
     "countryCode": "EU",
     "currencyName": "유로",
     "currencyCode": "EUR",
-    "rate": 1405.15,
+    "rate": 1405.38,
     "date": "2026-12-31",
     "type": "bank",
-    "cashBuy": 1433.11,
-    "cashSell": 1377.19,
-    "ttSend": 1419.2,
-    "ttReceive": 1391.1,
-    "timestamp": "2026-12-31T21:42:08.340Z"
+    "cashBuy": 1433.34,
+    "cashSell": 1377.42,
+    "ttSend": 1419.43,
+    "ttReceive": 1391.33,
+    "timestamp": "2027-01-01T02:24:30.077Z"
   },
   {
     "id": "20261231-GBP",
     "countryCode": "GB",
     "currencyName": "영국 파운드",
     "currencyCode": "GBP",
-    "rate": 1688.7,
+    "rate": 1689.78,
     "date": "2026-12-31",
     "type": "bank",
-    "cashBuy": 1721.96,
-    "cashSell": 1655.44,
-    "ttSend": 1705.58,
-    "ttReceive": 1671.82,
-    "timestamp": "2026-12-31T21:42:08.340Z"
+    "cashBuy": 1723.06,
+    "cashSell": 1656.5,
+    "ttSend": 1706.67,
+    "ttReceive": 1672.89,
+    "timestamp": "2027-01-01T02:24:30.077Z"
   },
   {
     "id": "20261231-JPY",
     "countryCode": "JP",
     "currencyName": "일본 엔",
     "currencyCode": "JPY",
-    "rate": 817.9,
+    "rate": 817.89,
     "date": "2026-12-31",
     "type": "bank",
-    "cashBuy": 832.21,
-    "cashSell": 803.59,
-    "ttSend": 825.91,
-    "ttReceive": 809.89,
-    "timestamp": "2026-12-31T21:42:08.340Z"
+    "cashBuy": 832.2,
+    "cashSell": 803.58,
+    "ttSend": 825.9,
+    "ttReceive": 809.88,
+    "timestamp": "2027-01-01T02:24:30.077Z"
   },
   {
     "id": "20261231-USD",
     "countryCode": "US",
     "currencyName": "미국 달러",
     "currencyCode": "USD",
-    "rate": 1333.1,
+    "rate": 1333,
     "date": "2026-12-31",
     "type": "bank",
-    "cashBuy": 1356.42,
-    "cashSell": 1309.78,
-    "ttSend": 1346.1,
-    "ttReceive": 1320.1,
-    "timestamp": "2026-12-31T21:42:08.340Z"
+    "cashBuy": 1356.32,
+    "cashSell": 1309.68,
+    "ttSend": 1346,
+    "ttReceive": 1320,
+    "timestamp": "2027-01-01T02:24:30.077Z"
   }
 ]
